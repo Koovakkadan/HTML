@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gourishankar Koovakkadan — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button id="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-left">
+        <h1>Gourishankar Koovakkadan</h1>
+        <p class="tagline">Full‑stack Web Developer — JavaScript &amp; Cloud</p>
+        <p class="lead">I'm a full‑stack developer from Kerala, India. I build accessible, performant web apps and enjoy shipping features that users love. I work primarily with modern JavaScript, React, and Node.js.</p>
+        <p class="actions"><a href="#projects" class="btn">View Projects</a> <a href="#contact" class="btn alt">Contact</a></p>
+        <p style="margin-top:12px"><a class="btn" href="assets/resume.pdf" download>Download Resume</a></p>
+      </div>
+      <div class="hero-right">
+        <img src="assets/profile.svg" alt="Gourishankar Koovakkadan — profile" class="profile">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About</h2>
+      <p>I specialize in building full‑stack web applications with a focus on usability and accessibility. I enjoy taking ideas from concept to production, working on both frontend interfaces and backend services. When I'm not coding I experiment with performance tuning and open‑source contributions.</p>
+      <p><strong>Location:</strong> Kerala, India • <strong>Email:</strong> <a href="mailto:gourishankar@example.com">gourishankar@example.com</a></p>
+      <p class="social">Social: <a href="https://github.com/gourishankar" target="_blank" rel="noopener">GitHub</a> • <a href="https://linkedin.com/in/gourishankar" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project">
+          <img src="assets/project1.svg" alt="Project One image" style="width:100%;border-radius:8px;margin-bottom:10px">
+          <h3>TaskMaster</h3>
+          <p>TaskMaster is a lightweight task manager focused on speed and keyboard-first interactions. Built with React and local persistence.</p>
+          <p class="meta">Tech: React, TypeScript, IndexedDB — <a href="https://github.com/gourishankar/taskmaster" target="_blank">Repo</a></p>
+        </article>
+
+        <article class="project">
+          <img src="assets/project2.svg" alt="Project Two image" style="width:100%;border-radius:8px;margin-bottom:10px">
+          <h3>StaticBlog</h3>
+          <p>A fast statically generated blog platform with Markdown support and deploy scripts for GitHub Pages. Focused on SEO and accessibility.</p>
+          <p class="meta">Tech: Eleventy, HTML, CSS — <a href="https://github.com/gourishankar/staticblog" target="_blank">Repo</a></p>
+        </article>
+
+        <article class="project">
+          <img src="assets/project3.svg" alt="Project Three image" style="width:100%;border-radius:8px;margin-bottom:10px">
+          <h3>Weatherly</h3>
+          <p>Weatherly is a small serverless app that aggregates weather data and visualizes it with charts. Includes caching on the edge for fast responses.</p>
+          <p class="meta">Tech: Node.js, Serverless, Chart.js — <a href="https://github.com/gourishankar/weatherly" target="_blank">Repo</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>JavaScript / TypeScript</li>
+        <li>React / Next.js</li>
+        <li>Node.js / Express</li>
+        <li>HTML &amp; CSS (Responsive, Accessible)</li>
+        <li>Serverless / Cloud (AWS, Vercel)</li>
+        <li>Testing / CI</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="role">
+          <h3>Freelance — Full‑stack Developer</h3>
+          <p class="dates">2020 – Present</p>
+          <p>Built web apps for small businesses, focusing on performance, accessibility, and maintainability. Improved load times by up to 45% for clients through optimizations.</p>
+        </div>
+
+        <div class="role">
+          <h3>Acme Solutions — Frontend Engineer</h3>
+          <p class="dates">2018 – 2020</p>
+          <p>Worked on a SaaS dashboard, implementing reusable components and improving developer experience with automated tooling.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>Bachelor of Technology in Computer Science — National Institute of Technology, Kerala • 2014 – 2018</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you'd like to work together or have a question, send a message — I'll reply promptly.</p>
+
+      <form id="contact-form">
+        <label for="name">Name</label><br>
+        <input id="name" name="name" required style="width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid #ddd"><br>
+        <label for="email">Email</label><br>
+        <input id="email" name="email" type="email" required style="width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid #ddd"><br>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5" required style="width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid #ddd"></textarea><br>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Gourishankar Koovakkadan — Built with ♥</small>
+    </div>
+  </footer>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // theme toggle
+    const btn = document.getElementById('theme-toggle');
+    const pref = localStorage.getItem('theme');
+    if (pref === 'dark') document.documentElement.classList.add('dark');
+    btn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+    
+    // contact form: open mail client with prefilled message
+    const form = document.getElementById('contact-form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = encodeURIComponent(document.getElementById('name').value.trim());
+        const email = encodeURIComponent(document.getElementById('email').value.trim());
+        const message = encodeURIComponent(document.getElementById('message').value.trim());
+        const subject = encodeURIComponent('Portfolio contact from ' + name);
+        const body = encodeURIComponent(`Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${message}`);
+        window.location.href = `mailto:gourishankar@example.com?subject=${subject}&body=${body}`;
+      });
+    }
+  </script>
+</body>
+</html>

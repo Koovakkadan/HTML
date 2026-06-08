@@ -1,0 +1,61 @@
+:root{
+  --bg:#ffffff;
+  --text:#0f1724;
+  --muted:#6b7280;
+  --accent:#0ea5a4;
+  --accent-2:#06b6d4;
+  --card:#f8fafc;
+  --radius:10px;
+  font-size:16px;
+}
+
+:root.dark{
+  --bg:#071022;
+  --text:#e6eef6;
+  --muted:#9aa9bb;
+  --accent:#2dd4bf;
+  --card:#0b1220;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+
+/* header/hero */
+.hero{padding:40px 0}
+.hero .container{display:flex;gap:24px;align-items:center}
+.hero-left{flex:1}
+.hero-right{width:160px}
+.profile{width:160px;height:160px;border-radius:12px;border:2px solid var(--card);background:var(--card)}
+h1{margin:0;font-size:2rem}
+.tagline{color:var(--accent);font-weight:600;margin-top:8px}
+.lead{color:var(--muted);margin-top:12px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;margin-right:8px}
+.btn.alt{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+
+/* sections */
+section{padding:40px 0;border-top:1px solid rgba(0,0,0,0.04)}
+section h2{margin:0 0 12px 0}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.project{background:var(--card);padding:16px;border-radius:var(--radius)}
+.skill-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.skill-list li{background:rgba(10,10,10,0.04);padding:8px 10px;border-radius:8px;color:var(--muted)}
+.site-footer{padding:24px 0;border-top:1px solid rgba(0,0,0,0.04);text-align:center;color:var(--muted)}
+
+/* theme toggle */
+#theme-toggle{position:fixed;right:16px;bottom:16px;padding:8px 10px;border-radius:8px;border:none;background:var(--card);cursor:pointer}
+
+/* responsive */
+@media(max-width:720px){
+  .hero .container{flex-direction:column;align-items:flex-start}
+  .hero-right{width:120px}
+  .profile{width:120px;height:120px}
+}
+
+/* small accessibility tweaks */
+a:focus{outline:3px solid rgba(14,165,164,0.15);outline-offset:3px}
+:root.dark #theme-toggle{background:#081123;color:var(--text)}
